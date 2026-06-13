@@ -1,0 +1,11 @@
+# Railway deployment configuration
+# Deploy at: https://railway.app (free tier available)
+
+[build]
+  builder = "nixpacks"
+  buildCommand = "npm install"
+
+[deploy]
+  startCommand = "npm start"
+  restartPolicyType = "ON_FAILURE"
+  restartPolicyMaxRetries = 10

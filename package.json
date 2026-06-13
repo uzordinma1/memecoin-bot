@@ -1,0 +1,19 @@
+{
+  "name": "memecoin-trading-bot",
+  "version": "1.0.0",
+  "description": "Autonomous memecoin trading bot for Base blockchain",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "generate-wallet": "node src/wallet-generator.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "ethers": "^6.13.0",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "winston": "^3.13.0",
+    "node-cron": "^3.0.3"
+  }
+}
